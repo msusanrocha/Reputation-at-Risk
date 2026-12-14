@@ -4,7 +4,7 @@ Code and results for the MSc thesis **"Reputation at Risk: Detecting Reputationa
 
 The full thesis is in [`docs/Reputation_at_Risk_Thesis.pdf`](docs/Reputation_at_Risk_Thesis.pdf).
 
-The code is licensed under MIT. The thesis (docs/) is © Madalena Rocha, all rights reserved.
+The code is licensed under MIT. The thesis (docs/) is © Madalena Susan Rocha, all rights reserved.
 
 ## Summary
 
