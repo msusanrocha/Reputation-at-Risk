@@ -1,0 +1,14 @@
+# Data (Reddit text and large downloads)
+data/
+data_nvidia2026/reddit/
+
+# Secret salt used to pseudonymize Reddit usernames
+salt.txt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Office lock and temp files
+~$*
+~WRL*.tmp

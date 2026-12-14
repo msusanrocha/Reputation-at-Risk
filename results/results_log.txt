@@ -1,0 +1,26 @@
+Events: 86; Yes: 12; No: 74
+
+== H1: event window vs own baseline (Yes events) ==
+n = 12; median difference (composite z) = 0.436; 9 of 12 above baseline
+Wilcoxon signed-rank (two-sided): W = 21.0, p = 0.1763; sign test p = 0.1460
+Leave-one-company-out p-values: Apple: 0.3594, Google: 0.3203, Meta: 0.1763, Microsoft: 0.5469, NVIDIA: 0.1763, Samsung: 0.1763, Tesla: 0.0078
+Per-company table saved (h1_per_company.csv).
+Post level (Yes events): 2507 window posts vs 10560 baseline posts; medians 50.7 vs 47.0; Mann-Whitney U = 13843566, p = 0.0004
+
+== Detection test: composite score, Yes vs No (all candidates) ==
+ROC-AUC = 0.604 (95% CI 0.394-0.813); threshold 50: 53 flagged, precision 0.17, recall 0.75
+Mann-Whitney U Yes vs No: U = 536.0, p = 0.2541
+
+== H3: sentiment-only vs composite AUC (paired DeLong) ==
+AUC sentiment-only = 0.628; composite = 0.604; z = -0.56, p = 0.5757
+
+== Sensitivity ==
+weights 0.7/0.3: H1 n=12, p=0.1763; AUC=0.622; H3 0.628 vs 0.622, p=0.7145
+weights 0.3/0.7: H1 n=12, p=0.2036; AUC=0.577; H3 0.628 vs 0.577, p=0.4291
+post score in engagement (67 events): H1 n=9, p=0.3594; AUC=0.615; H3 0.640 vs 0.615, p=0.3928
+without events < 100 window posts (79 events): H1 n=10, p=0.0371; AUC=0.691; H3 0.729 vs 0.691, p=0.4701
+
+== H2: annotators ==
+Items labelled by both: 200; agreement 71.5%; Cohen's kappa = 0.420
+57 disagreements written to labelling/h2_disagreements.csv for resolution
+Spearman (post score vs consensus label): rho = 0.427, p = <0.0001, n = 200

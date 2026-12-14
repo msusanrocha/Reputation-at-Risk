@@ -1,0 +1,11 @@
+requests
+pandas
+numpy
+scipy
+matplotlib
+openpyxl
+zstandard
+fast-langdetect
+# sentiment step only (run on a GPU, e.g. Kaggle):
+transformers
+torch
