@@ -4,6 +4,8 @@ Code and results for the MSc thesis **"Reputation at Risk: Detecting Reputationa
 
 The full thesis is in [`docs/Reputation_at_Risk_Thesis.pdf`](docs/Reputation_at_Risk_Thesis.pdf).
 
+The code is licensed under MIT. The thesis (docs/) is © Madalena Rocha, all rights reserved.
+
 ## Summary
 
 The thesis tests whether a composite score of sentiment and engagement from Reddit can identify negative shifts in technology companies' public reputation. A 0–100 risk score was built for seven companies (Apple, Google, Meta, Microsoft, NVIDIA, Samsung, Tesla) from 2023 to 2025, combining RoBERTa sentiment with engagement normalized by subreddit size. It was tested against 86 news-coverage spikes from GDELT, 12 of which were manually confirmed as negative reputational events, and against human judgment of 200 posts.
