@@ -2,7 +2,7 @@
 
 Code and results for the MSc thesis **"Reputation at Risk: Detecting Reputational Threats to Technology Companies through Reddit Sentiment and Engagement"** (Madalena Rocha, MSc in Business Analytics, Nova School of Business and Economics, 2026–27; advisor: Nuno André da Silva).
 
-The full thesis is in [`docs/Reputation_at_Risk_Thesis.pdf`](docs/2026-27_Fall_72541_Madalena Rocha.pdf).
+The full thesis is in [`docs/2026-27_Fall_72541_Madalena Rocha.pdf`](docs/2026-27_Fall_72541_Madalena Rocha.pdf).
 
 The code is licensed under MIT. The thesis (docs/) is © Madalena Susan Rocha, all rights reserved.
 
